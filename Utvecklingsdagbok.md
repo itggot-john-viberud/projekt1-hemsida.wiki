@@ -1,3 +1,16 @@
+# 2018-02-09
+## Vad har jag gjort idag?
+* Fixat headern
+* Gjort en första loga
+* börjat på första bilden på sidan
+
+## Vad har jag lärt mig/varit svårt?
+* Mer om grid, för att få headern att se bättre ut. Lärt mig att gör det svåra sist host host menu. 
+
+## Vad ska jag göra nästa gång?
+* Photoshopa frontbilden och eventuella andra bilder
+* fixa rubriker för första sidan
+
 # 2018-01-19
 ## Vad har jag gjort idag?
 * installerat github desktop
