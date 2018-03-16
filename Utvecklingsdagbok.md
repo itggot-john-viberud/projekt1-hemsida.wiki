@@ -1,3 +1,15 @@
+# 2018-03-16
+## Vad har jag gjort idag?
+* Fixat stasis och sass
+
+
+## Vad har jag lärt mig/varit svårt?
+* lärt mig om stasis och sass
+* Det var svårt att förstå hur stasis och sass fungerade på mestadels egen hand.
+
+## Vad ska jag göra nästa gång?
+* Fixa så sass filerna blir enklare och att css ligger på rätt ställen så att det blir lätt läst.
+
 # 2018-02-09
 ## Vad har jag gjort idag?
 * Fixat headern
